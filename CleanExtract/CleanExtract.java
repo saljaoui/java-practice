@@ -2,12 +2,11 @@ public class CleanExtract {
     public static String extract(String s) {
         String res = "";
 
-        if (!s.contains("|")) {
-            return s.replace(".", "");
-        }
+if (!s.contains("|") && !s.isEmpty() && s.charAt(0) != '.') {
+    return s;
+}
         // your code here
         for (String str : s.split("\\|")) {
-            // System.out.println(str);
 
             int count = 0;
             boolean first = false;
@@ -19,6 +18,10 @@ public class CleanExtract {
                     count += 1;
                 }
             }
+
+            // System.out.println(str);
+            // System.out.println(count);
+
             if (count == 0) {
                     correct_str += str;
                     continue;
@@ -26,7 +29,11 @@ public class CleanExtract {
 
 
             for (char character : str.toCharArray()) {
+                
                 // System.out.println(character);
+                // System.out.println(count);
+                // System.out.println("=============");
+                
 
                 if (character ==  '.' && first == false) {
                     count -= 1;
@@ -37,13 +44,17 @@ public class CleanExtract {
                         correct_str += character;
                     }
                 } else if (count != 0 && first == true) {
+                    // System.out.println(character);
+                    correct_str += character;
+                } else if (count == 0 && first == true) {
                     correct_str += character;
                 }
             }
 
             // System.out.println(correct_str);
+            // System.out.println(str);
             if (correct_str != "") {
-res += correct_str.trim() + " ";
+                res += correct_str.trim() + " ";
             }
             // System.out.println(count);
         }
