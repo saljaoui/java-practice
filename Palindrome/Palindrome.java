@@ -1,6 +1,10 @@
 public class Palindrome {
     public static boolean isPalindrome(String s) {
         // your code here
+
+        if (s == null){
+            return 0;
+        }
         System.out.println(s);
         System.out.println(s.length());
 
