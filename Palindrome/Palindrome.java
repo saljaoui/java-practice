@@ -15,9 +15,9 @@ public class Palindrome {
 
         for (int i = 0; i < len; i++) {
 
-        if (s.charAt(i) != s.charAt(end)) {
-            return false;
-        }
+if (Character.toLowerCase(s.charAt(i)) != Character.toLowerCase(s.charAt(end))) {
+    return false;
+}
         System.out.println(end);
         System.out.println(i);
 
