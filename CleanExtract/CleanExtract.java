@@ -33,7 +33,7 @@ public class CleanExtract {
                     if (count != 0) {
                         correct_str += character;
                     }
-                } else if (count != 0) {
+                } else if (count != 0 && first == true) {
                     correct_str += character;
                 }
             }
