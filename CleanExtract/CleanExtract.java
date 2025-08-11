@@ -39,7 +39,9 @@ public class CleanExtract {
             }
 
             // System.out.println(correct_str);
-            res += correct_str.trim() + " ";
+            if (correct_str != "") {
+res += correct_str.trim() + " ";
+            }
             // System.out.println(count);
         }
 
