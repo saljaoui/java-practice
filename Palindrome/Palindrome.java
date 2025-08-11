@@ -3,7 +3,7 @@ public class Palindrome {
         // your code here
 
         if (s == null){
-            return 0;
+            return false;
         }
         System.out.println(s);
         System.out.println(s.length());
