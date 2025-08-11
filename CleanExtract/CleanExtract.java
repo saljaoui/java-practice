@@ -1,6 +1,10 @@
 public class CleanExtract {
     public static String extract(String s) {
         String res = "";
+
+        if (!s.contains("|")) {
+            return s;
+        }
         // your code here
         for (String str : s.split("\\|")) {
             // System.out.println(str);
@@ -15,7 +19,6 @@ public class CleanExtract {
                     count += 1;
                 }
             }
-
             if (count == 0) {
                     correct_str += str;
                     continue;
