@@ -3,7 +3,7 @@ public class CleanExtract {
         String res = "";
 
         if (!s.contains("|")) {
-            return s;
+            return s.replace(".", "");
         }
         // your code here
         for (String str : s.split("\\|")) {
