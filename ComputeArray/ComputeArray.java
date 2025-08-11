@@ -2,7 +2,7 @@ public class ComputeArray {
     public static int[] computeArray(int[] array) {
         // your code here
         if (array == null) {
-            return new int[0];
+            return array;
         }
          int[] res = new int[array.length];
 
