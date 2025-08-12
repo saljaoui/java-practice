@@ -6,6 +6,7 @@ public class CatInFile {
 
         try (InputStream in = System.in;
              FileOutputStream out = new FileOutputStream(args[0])) {
+
             byte[] buffer = new byte[8192];
             int bytesRead;
 
@@ -13,4 +14,5 @@ public class CatInFile {
                 out.write(buffer, 0, bytesRead);
         }
     }
+}
 }
