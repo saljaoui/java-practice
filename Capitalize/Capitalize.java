@@ -8,6 +8,7 @@ public class Capitalize {
         if (args.length < 2) {
             return;
         }
+        System.out.println(">>>>>>");
 
         byte[] content = Files.readAllBytes(Paths.get(args[0]));
         String str = new String(content, StandardCharsets.UTF_8);
