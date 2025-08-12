@@ -6,7 +6,6 @@ public class CatInFile {
 
         try (InputStream in = System.in;
              FileOutputStream out = new FileOutputStream(args[0])) {
-
             int b;
             while ((b = in.read()) != -1) {
                 out.write(b);
