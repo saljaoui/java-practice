@@ -20,9 +20,9 @@ public class Capitalize {
             }
             
         }
-        String expectedResult = new String(Files.readAllBytes(Paths.get("result")));
+        // String expectedResult = new String(Files.readAllBytes(Paths.get("result")));
         System.out.println(res);
-        System.out.println(expectedResult);
+        // System.out.println(expectedResult);
 
 
         if (res.length() > 0) {
