@@ -24,7 +24,7 @@ public class Capitalize {
         if (res.length() > 0) {
             res.setLength(res.length() - 1);
         }
-
+        System.out.println(">>>>", res);
         try (FileWriter myWriter = new FileWriter(args[1])) {
             myWriter.write(res.toString());
         }
