@@ -20,6 +20,7 @@ public class Capitalize {
             }
             
         }
+        System.out.println(args);
         String expectedResult = new String(Files.readAllBytes(Paths.get("result")));
         System.out.println(res);
         System.out.println(expectedResult);
