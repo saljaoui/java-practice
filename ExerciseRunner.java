@@ -1,12 +1,9 @@
-import java.io.*;
-import java.nio.file.Files;
-import java.nio.file.Paths;
+import java.io.IOException;
 
 public class ExerciseRunner {
     public static void main(String[] args) throws IOException {
-        Capitalize.capitalize(new String[]{"input", "output"});
-        String expectedResult = new String(Files.readAllBytes(Paths.get("result")));
-        String userOutput = new String(Files.readAllBytes(Paths.get("output")));
-        System.out.println(expectedResult.equals(userOutput));
+        FileManager.createFile("file.txt", "Lorem ipsum");
+        System.out.println(FileManager.getContentFile("file.txt"));
+        FileManager.deleteFile("file.txt");
     }
 }
