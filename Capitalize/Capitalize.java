@@ -10,7 +10,7 @@ public class Capitalize {
         }
 
         byte[] content = Files.readAllBytes(Paths.get(args[0]));
-        String str = "";
+        String str = new String(content, StandardCharsets.UTF_8);
         StringBuilder res = new StringBuilder();
 
         for (String s : str.split(" ")) {
