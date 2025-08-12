@@ -10,6 +10,6 @@ public class FileSearch {
                 }
             }
         } catch (IOException e) {}
-        return "";
+        return null;
     }
 }
