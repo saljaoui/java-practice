@@ -20,10 +20,15 @@ public class Capitalize {
             }
             
         }
-        System.out.println(args);
-        String expectedResult = new String(Files.readAllBytes(Paths.get("result")));
+
+         File file = new File("result");
+        if (file.exists()) {
+                    String expectedResult = new String(Files.readAllBytes(Paths.get("result")));
         System.out.println(res);
         System.out.println(expectedResult);
+        }
+
+
 
 
         if (res.length() > 0) {
