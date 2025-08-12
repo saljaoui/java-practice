@@ -15,21 +15,11 @@ public class Capitalize {
 
         for (String s : str.split(" ")) {
             if (s.length() > 0) {
-                res.append(s.substring(0, 1).toUpperCase()).append(s.substring(1));
+                res.append(s.substring(0, 1).toUpperCase()).append(s.substring(1).toLowerCase());
                 res.append(" ");
             }
             
         }
-
-         File file = new File("result");
-        if (file.exists()) {
-                    String expectedResult = new String(Files.readAllBytes(Paths.get("result")));
-        System.out.println(res);
-        System.out.println(expectedResult);
-        }
-
-
-
 
         if (res.length() > 0) {
             res.setLength(res.length() - 1);
