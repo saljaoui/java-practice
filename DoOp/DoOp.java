@@ -3,7 +3,7 @@
 public class DoOp {
     public static String operate(String[] args) {
         // your code here
-        if (args.length != 3) { return ""; }
+        if (args.length != 3) { return "Error"; }
 
         if (args[1] == "+" || args[1] == "-" || args[1] == "*") {
             return first(args);
