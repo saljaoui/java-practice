@@ -9,7 +9,7 @@ public class Cat {
         try (Scanner myScan = new Scanner(new File(filePath))) {
             while (myScan.hasNextLine()) {
                 String data = myScan.nextLine();
-                System.out.println(data);
+                System.out.print(data);
             }
         } catch (FileNotFoundException e) {
             // System.err.println("File not found: " + filePath);
