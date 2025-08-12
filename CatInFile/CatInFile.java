@@ -7,11 +7,9 @@ public class CatInFile {
         try (InputStream in = System.in;
              FileOutputStream out = new FileOutputStream(args[0])) {
 
-            byte[] buffer = new byte[8192];
-            int bytesRead;
-
-            while ((bytesRead = in.read(buffer)) != -1) {
-                out.write(buffer, 0, bytesRead);
+            int b;
+            while ((b = in.read()) != -1) {
+                out.write(b);
             }
         }
     }
