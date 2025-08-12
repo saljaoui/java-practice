@@ -16,8 +16,9 @@ public class Capitalize {
         for (String s : str.split(" ")) {
             if (s.length() > 0) {
                 res.append(s.substring(0, 1).toUpperCase()).append(s.substring(1));
+                res.append(" ");
             }
-            res.append(" ");
+            
         }
 
         if (res.length() > 0) {
