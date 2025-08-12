@@ -20,11 +20,15 @@ public class Capitalize {
             }
             
         }
+        String expectedResult = new String(Files.readAllBytes(Paths.get("result")));
+        System.out.println(res);
+        System.out.println(expectedResult);
+
 
         if (res.length() > 0) {
             res.setLength(res.length() - 1);
         }
-        System.out.println(">>>>", res);
+        
         try (FileWriter myWriter = new FileWriter(args[1])) {
             myWriter.write(res.toString());
         }
