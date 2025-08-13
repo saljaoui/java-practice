@@ -29,7 +29,6 @@ public class Planet extends CelestialObject {
         return this.centerStar.equals(obj.centerStar);
     }
 
-    @Override
     public int hashCode() {
         return Objects.hash(this.name, this.x, this.y, this.z, this.centerStar);
     }
