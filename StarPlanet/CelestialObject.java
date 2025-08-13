@@ -46,15 +46,15 @@ public class CelestialObject {
     }
 
     @Override
-    public boolean equals(Object o) {
+    public boolean equals(CelestialObject o) {
         if (this == o) return true;
         if (o == null) return false;
         if (this.getClass() != o.getClass()) return false;
-        CelestialObject other = (CelestialObject) o;
-        return (this.x == other.x) &&
-               (this.y == other.y) &&
-               (this.z == other.z) &&
-               (this.name == other.name);
+        // CelestialObject other = (CelestialObject) o;
+        return (this.x == o.x) &&
+               (this.y == o.y) &&
+               (this.z == o.z) &&
+               (this.name == o.name);
     }
 
     @Override
