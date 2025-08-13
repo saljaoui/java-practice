@@ -5,7 +5,7 @@ public class Planet extends CelestialObject {
     Star centerStar;
     public Planet() {
         super();
-        this.centerStar = new Star("Soleil", 0.0, 0.0, 0.0, 0.0);
+        this.centerStar = new Star();
     }
 
     public Planet(String name, double x, double y, double z, Star star) {
@@ -24,10 +24,9 @@ public class Planet extends CelestialObject {
     }
 
 public boolean equals(Planet obj) {
-    // if (obj ==  null) return false;
-    if (!super.equals(obj.centerStar)) return false;
-        // if (!(obj instanceof Planet)) return false;
-        
+
+    if (!super.equals(obj)) return false;
+
         return this.centerStar.equals(obj.centerStar);
     }
 
