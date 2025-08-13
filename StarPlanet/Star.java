@@ -16,10 +16,10 @@ public class Star extends CelestialObject {
     public double getMagnitude() { return this.magnitude; }
     public void setMagnitude(double magnitude) { this.magnitude = magnitude; }
 
-    public boolean equals(Object o) {
+    public boolean equals(Star o) {
         if (!super.equals(o)) return false;
-        Star other = (Star) o;
-        return this.magnitude == other.magnitude;
+        // Star other = (Star) o;
+        return this.magnitude == o.magnitude;
     }
 
     public String toString() {
