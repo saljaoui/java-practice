@@ -10,7 +10,11 @@ public class Planet extends CelestialObject {
     }
 
     public Planet(String name, double x, double y, double z, Star star) {
-        super(name, x, y, z);
+        // super(name, x, y, z);
+        this.name = name;
+        this.x = x;
+        this.y = y;
+        this.z = z;
         this.centerStar = star;
     }
 
