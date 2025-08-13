@@ -1,11 +1,11 @@
 import java.util.Objects;
 
 public class CelestialObject {
-    public double x;
-    public double y;
-    public double z;
-    public String name;
-    public static final long KM_IN_ONE_AU = 150_000_000;
+    private double x;
+    private double y;
+    private double z;
+    private String name;
+    public static final long KM_IN_ONE_AU = 150_000_000L;
 
     public CelestialObject() {
         this.name = "Soleil";
@@ -40,22 +40,25 @@ public class CelestialObject {
         return KM_IN_ONE_AU * getDistanceBetween(obj1, obj2);
     }
 
+    @Override
     public String toString() {
         return String.format("%s is positioned at (%.3f, %.3f, %.3f)", name, x, y, z);
     }
 
-    public boolean equals(CelestialObject earth) {
-        if (this == null || earth == null) return false; 
-        if (this.getClass() != earth.getClass()) return false;
-
-        return this.name == earth.name &&
-        this.x == earth.x &&
-        this.y == earth.y &&
-        this.z == earth.z;
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (o == null) return false;
+        if (this.getClass() != o.getClass()) return false;
+        CelestialObject other = (CelestialObject) o;
+        return Double.compare(this.x, other.x) == 0 &&
+               Double.compare(this.y, other.y) == 0 &&
+               Double.compare(this.z, other.z) == 0 &&
+               Objects.equals(this.name, other.name);
     }
 
+    @Override
     public int hashCode() {
-        return Objects.hash(x, y, z, name);
+        return Objects.hash(name, x, y, z);
     }
 }
-

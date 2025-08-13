@@ -1,16 +1,20 @@
 public class ExerciseRunner {
 
     public static void main(String[] args) {
-        Planet earth = new Planet();
-        Planet naboo = new Planet("Naboo", 17.4389, 8349.1, 8943.92, new Star("Betelgeuse", 128.23, -12.82, 32.328, 1289.3));
-
-        // System.out.println(naboo.toString());
-        // System.out.println(earth.toString());
-        System.out.println(earth.getCenterStar());
-        System.out.println(new Star());
-
-
+        Planet planet = new Planet();
+        Star expectedStar = new Star();
+        Star actualStar = planet.getCenterStar();
         
-        // System.out.println(naboo.getCenterStar().toString());
+        System.out.println("Expected Star: " + expectedStar);
+        System.out.println("Actual Star: " + actualStar);
+        System.out.println("Are they equal? " + actualStar.equals(expectedStar));
+        System.out.println("Expected hashCode: " + expectedStar.hashCode());
+        System.out.println("Actual hashCode: " + actualStar.hashCode());
+        
+        // Simple check without AssertJ
+        if (!actualStar.equals(expectedStar)) {
+            throw new AssertionError("❌ centerStar is not correct");
+        }
+        System.out.println("✅ Test PASSED!");
     }
 }

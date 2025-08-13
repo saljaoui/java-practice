@@ -5,6 +5,7 @@ public class Star extends CelestialObject {
 
     public Star() {
         super();
+        this.magnitude = 0.0;
     }
 
     public Star(String name, double x, double y, double z, double magnitude) {
@@ -15,16 +16,20 @@ public class Star extends CelestialObject {
     public double getMagnitude() { return this.magnitude; }
     public void setMagnitude(double magnitude) { this.magnitude = magnitude; }
 
-    public boolean equals(Star earth) {
-        if (!super.equals(earth)) return false;
-        return this.magnitude == earth.magnitude;
+    @Override
+    public boolean equals(Object o) {
+        if (!super.equals(o)) return false; // super.equals already checks class/type
+        Star other = (Star) o;
+        return Double.compare(this.magnitude, other.magnitude) == 0;
     }
 
+    @Override
     public String toString() {
-        return String.format("%s shines at the %.3f magnitude", this.name, this.magnitude);
+        return String.format("%s shines at the %.3f magnitude", getName(), this.magnitude);
     }
 
+    @Override
     public int hashCode() {
-        return Objects.hash(x, y, z, magnitude, name);
+        return Objects.hash(getName(), getX(), getY(), getZ(), magnitude);
     }
 }
