@@ -45,7 +45,8 @@ public class CelestialObject {
     }
 
     public boolean equals(CelestialObject earth) {
-        if (this == null || earth == null) { return false; }
+        if (this == null || earth == null) return false; 
+        if (this.getClass() != earth.getClass()) return false;
 
         return this.name == earth.name &&
         this.x == earth.x &&
