@@ -1,6 +1,5 @@
 import java.util.Objects;
 
-
 public class Planet extends CelestialObject {
     private Star centerStar;
     
@@ -8,15 +7,20 @@ public class Planet extends CelestialObject {
         super();
         this.centerStar = new Star();
     }
-
-    public Planet(String name, double x, double y, double z, Star star) {
+    
+    public Planet(String name, double x, double y, double z, Star centerStar) {
         super(name, x, y, z);
-        this.centerStar = star;
+        this.centerStar = centerStar;
     }
-
-    public Star getCenterStar() { return this.centerStar; }
-    public void setCenterStar(Star star) { this.centerStar = star; }
-
+    
+    public Star getCenterStar() { 
+        return this.centerStar; 
+    }
+    
+    public void setCenterStar(Star centerStar) { 
+        this.centerStar = centerStar; 
+    }
+    
     @Override
     public String toString() {
         return String.format("%s circles around %s at %.3f AU",
@@ -24,14 +28,18 @@ public class Planet extends CelestialObject {
             this.centerStar.getName(),
             this.getDistanceBetween(this, this.centerStar));
     }
-
-    public boolean equals(Planet obj) {
+    
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) return true;
+        if (obj == null || getClass() != obj.getClass()) return false;
         if (!super.equals(obj)) return false;
-        return this.centerStar.equals(obj.centerStar);
+        Planet planet = (Planet) obj;
+        return Objects.equals(centerStar, planet.centerStar);
     }
-
+    
+    @Override
     public int hashCode() {
-        return Objects.hash(this.name, this.x, this.y, this.z, this.centerStar);
+        return Objects.hash(super.hashCode(), centerStar);
     }
-
 }
