@@ -40,21 +40,24 @@ public class CelestialObject {
         return KM_IN_ONE_AU * getDistanceBetween(obj1, obj2);
     }
 
+    @Override
     public String toString() {
         return String.format("%s is positioned at (%.3f, %.3f, %.3f)", name, x, y, z);
     }
 
-    public boolean equals(CelestialObject o) {
+    @Override
+    public boolean equals(Object o) {
         if (this == o) return true;
         if (o == null) return false;
         if (this.getClass() != o.getClass()) return false;
-        // CelestialObject other = (CelestialObject) o;
-        return this.x == o.x &&
-               this.y == o.y &&
-               this.z == o.z &&
-               this.name == o.name;
+        CelestialObject other = (CelestialObject) o;
+        return Double.compare(this.x, other.x) == 0 &&
+               Double.compare(this.y, other.y) == 0 &&
+               Double.compare(this.z, other.z) == 0 &&
+               Objects.equals(this.name, other.name);
     }
 
+    @Override
     public int hashCode() {
         return Objects.hash(name, x, y, z);
     }
