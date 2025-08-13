@@ -20,6 +20,10 @@ public class Star extends CelestialObject {
         return this.magnitude == earth.magnitude;
     }
 
+    public String toString() {
+        return String.format("s% shines at the %.3f magnitude", magnitude);
+    }
+
     public int hashCode() {
         return Objects.hash(x, y, z, magnitude, name);
     }
