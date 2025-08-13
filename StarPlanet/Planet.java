@@ -23,13 +23,12 @@ public class Planet extends CelestialObject {
             getDistanceBetween(this, this.centerStar));
     }
 
-    public boolean equals(Object o) {
+    public boolean equals(Planet o) {
         if (this == o) return true;
         if (o == null) return false;
         if (this.getClass() != o.getClass()) return false;
         if (!super.equals(o)) return false;
-        Planet other = (Planet) o;
-        return this.centerStar.equals(other.centerStar);
+        return this.centerStar.equals(o.centerStar);
     }
 
     public int hashCode() {
