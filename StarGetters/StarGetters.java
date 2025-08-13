@@ -1,4 +1,4 @@
-public class CelestialObject {
+public class StarGetters {
     public double x;
     public double y;
     public double z;
