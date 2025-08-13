@@ -1,3 +1,5 @@
+import java.util.Objects;
+
 public class Star extends CelestialObject {
     private double magnitude;
 
@@ -24,6 +26,9 @@ public class Star extends CelestialObject {
         this.y == earth.y &&
         this.z == earth.z &&
         this.magnitude == earth.magnitude;
-        
+    }
+
+    public int hashCode() {
+        return Objects.hash(x, y, z, magnitude, name);
     }
 }
