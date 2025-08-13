@@ -22,7 +22,7 @@ public class Planet extends CelestialObject {
 
     public boolean equals(Planet star) {
         if (!super.equals(star)) return false;
-        return true;
+        return star.centerStar == this.centerStar;
     }
 
 }
