@@ -4,29 +4,20 @@ public class Star extends CelestialObject {
     private double magnitude;
 
     public Star() {
-        this.name = "Soleil";
+        super();
     }
 
     public Star(String name, double x, double y, double z, double magnitude) {
-        this.x = x;
-        this.y = y;
-        this.z = z;
+        super(name, x, y, z);
         this.magnitude = magnitude;
-        this.name = name;
     }
 
     public double getMagnitude() { return this.magnitude; }
     public void setMagnitude(double magnitude) { this.magnitude = magnitude; }
 
     public boolean equals(Star earth) {
-        if (earth == null) { return false; }
-       if (this.getClass() != earth.getClass()) return false;
-
-        return this.name == earth.name &&
-        this.x == earth.x &&
-        this.y == earth.y &&
-        this.z == earth.z &&
-        this.magnitude == earth.magnitude;
+        if (!super.equals(earth)) return false;
+        return this.magnitude == earth.magnitude;
     }
 
     public int hashCode() {
