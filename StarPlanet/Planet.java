@@ -16,7 +16,6 @@ public class Planet extends CelestialObject {
     public Star getCenterStar() { return this.centerStar; }
     public void setCenterStar(Star star) { this.centerStar = star; }
 
-    @Override
     public String toString() {
         return String.format("%s circles around %s at the %.3f AU",
             this.getName(),
@@ -24,7 +23,6 @@ public class Planet extends CelestialObject {
             getDistanceBetween(this, this.centerStar));
     }
 
-    @Override
     public boolean equals(Object o) {
         if (this == o) return true;
         if (o == null) return false;
@@ -34,7 +32,6 @@ public class Planet extends CelestialObject {
         return Objects.equals(this.centerStar, other.centerStar);
     }
 
-    @Override
     public int hashCode() {
         return Objects.hash(getName(), getX(), getY(), getZ(), centerStar);
     }
