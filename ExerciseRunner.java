@@ -6,6 +6,11 @@ public class ExerciseRunner {
 
         System.out.println(naboo.toString());
         System.out.println(earth.toString());
+        // System.out.println(earth.getCenterStar());
+        // System.out.println(new Star());
+
+
+        
         System.out.println(naboo.getCenterStar().toString());
     }
 }
