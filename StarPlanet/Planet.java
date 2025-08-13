@@ -3,8 +3,9 @@ import java.util.Objects;
 
 public class Planet extends CelestialObject {
     private Star centerStar;
-public Planet() {
-        super("Soleil", 0, 0, 0);
+    
+    public Planet() {
+        super();
         this.centerStar = new Star();
     }
 
@@ -22,9 +23,21 @@ public Planet() {
                 this.centerStar.getName(),
                 this.getDistanceBetween(this, this.centerStar));
     }
-    public boolean equals(Planet obj) {
-        if (!super.equals(obj)) return false;
-        return this.centerStar.equals(obj.centerStar);
+    
+ public boolean equals(Object obj) {
+        if (this == obj)
+            return true;
+        if (!super.equals(obj))
+            return false;
+        if (getClass() != obj.getClass())
+            return false;
+        Planet other = (Planet) obj;
+        if (centerStar == null) {
+            if (other.centerStar != null)
+                return false;
+        } else if (!centerStar.equals(other.centerStar))
+            return false;
+        return true;
     }
 
     public int hashCode() {
