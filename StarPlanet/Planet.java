@@ -29,7 +29,7 @@ public class Planet extends CelestialObject {
         if (this.getClass() != o.getClass()) return false;
         if (!super.equals(o)) return false;
         Planet other = (Planet) o;
-        return Objects.equals(this.centerStar, other.centerStar);
+        return this.centerStar.equals(other.centerStar);
     }
 
     public int hashCode() {
