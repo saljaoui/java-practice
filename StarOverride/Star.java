@@ -28,7 +28,7 @@ public class Star extends CelestialObject {
         this.magnitude == earth.magnitude;
     }
 
-    public int hashCode() {
-        return Objects.hash(x, y, z, magnitude, name);
-    }
+    // public int hashCode() {
+    //     return Objects.hash(x, y, z, magnitude, name);
+    // }
 }
