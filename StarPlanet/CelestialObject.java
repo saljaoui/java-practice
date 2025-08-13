@@ -51,10 +51,10 @@ public class CelestialObject {
         if (o == null) return false;
         if (this.getClass() != o.getClass()) return false;
         CelestialObject other = (CelestialObject) o;
-        return Double.compare(this.x, other.x) == 0 &&
-               Double.compare(this.y, other.y) == 0 &&
-               Double.compare(this.z, other.z) == 0 &&
-               Objects.equals(this.name, other.name);
+        return (this.x == other.x) &&
+               (this.y == other.y) &&
+               (this.z == other.z) &&
+               (this.name == other.name);
     }
 
     @Override

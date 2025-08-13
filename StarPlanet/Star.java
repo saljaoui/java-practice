@@ -18,7 +18,6 @@ public class Star extends CelestialObject {
 
     public boolean equals(Star o) {
         if (!super.equals(o)) return false;
-        // Star other = (Star) o;
         return this.magnitude == o.magnitude;
     }
 
