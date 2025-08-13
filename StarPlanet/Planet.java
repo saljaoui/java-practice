@@ -23,21 +23,9 @@ public class Planet extends CelestialObject {
                 this.centerStar.getName(),
                 this.getDistanceBetween(this, this.centerStar));
     }
-    
- public boolean equals(Object obj) {
-        if (this == obj)
-            return true;
-        if (!super.equals(obj))
-            return false;
-        if (getClass() != obj.getClass())
-            return false;
-        Planet other = (Planet) obj;
-        if (centerStar == null) {
-            if (other.centerStar != null)
-                return false;
-        } else if (!centerStar.equals(other.centerStar))
-            return false;
-        return true;
+    public boolean equals(Planet obj) {
+        if (!super.equals(obj)) return false;
+        return this.centerStar.equals(obj.centerStar);
     }
 
     public int hashCode() {
