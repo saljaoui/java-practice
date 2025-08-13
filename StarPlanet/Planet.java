@@ -20,11 +20,22 @@ public class Planet extends CelestialObject {
                 this.getDistanceBetween(this, this.centerStar));
     }
 
-    public boolean equals(Star earth) {
-        if (!super.equals(earth)) return false;
-        return this.centerStar.magnitude == earth.magnitude &&
-        this.centerStar.equals(earth)
-        ;
+public boolean equals(Object obj) {
+        if (this == obj) return true;
+        if (!super.equals(obj)) return false;
+        if (!(obj instanceof Planet)) return false;
+        
+        Planet other = (Planet) obj;
+        
+        // Two planets with different centerStars should not be equal
+        if (this.centerStar == null && other.centerStar == null) {
+            return true;
+        }
+        if (this.centerStar == null || other.centerStar == null) {
+            return false;
+        }
+        
+        return this.centerStar.equals(other.centerStar);
     }
 
 }
