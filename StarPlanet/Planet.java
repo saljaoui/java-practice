@@ -1,5 +1,6 @@
 import java.util.Objects;
 
+
 public class Planet extends CelestialObject {
     Star centerStar;
     public Planet() {
@@ -22,16 +23,21 @@ public class Planet extends CelestialObject {
                 this.getDistanceBetween(this, this.centerStar));
     }
 
-public boolean equals(Planet obj) {
-    if (obj ==  null) return false;
-    if (!super.equals(obj.centerStar)) return false;
-        // if (!(obj instanceof Planet)) return false;
-        
-        return this.centerStar.equals(obj.centerStar);
+    public boolean equals(Object obj) {
+        if(obj==null || !(obj instanceof Planet)) return false;
+
+        Planet that = Planet.class.cast(obj);
+
+        return this.name == that.name
+            && this.x == that.x
+            && this.y == that.y
+            && this.z == that.z
+            && this.centerStar == that.centerStar;
     }
 
-        public int hashCode() {
-        return Objects.hash(x, y, z, name, centerStar);
+    public int hashCode() {
+        return Objects.hash(this.name, this.x, this.y, this.z, this.centerStar);
     }
 
 }
+
