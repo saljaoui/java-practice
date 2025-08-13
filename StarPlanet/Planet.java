@@ -13,11 +13,16 @@ public class Planet extends CelestialObject {
     public Star getCenterStar() { return this.centerStar; }
     public void setCenterStar(Star star) { this.centerStar = star; }
 
-public String toString() {
-    return String.format("%s circles around %s at %.3f AU",
-            this.getName(),
-            this.centerStar.getName(),
-            this.getDistanceBetween(this, this.centerStar));
-}
+    public String toString() {
+        return String.format("%s circles around %s at %.3f AU",
+                this.getName(),
+                this.centerStar.getName(),
+                this.getDistanceBetween(this, this.centerStar));
+    }
+
+    public boolean equals(Planet star) {
+        if (!super.equals(star)) return false;
+        return true;
+    }
 
 }
