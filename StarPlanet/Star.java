@@ -1,7 +1,7 @@
 import java.util.Objects;
 
 public class Star extends CelestialObject {
-    public double magnitude;
+    private double magnitude;
 
     public Star() {
         super();
