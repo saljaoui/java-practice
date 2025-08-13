@@ -4,13 +4,13 @@ import java.util.Objects;
 public class Planet extends CelestialObject {
     private Star centerStar;
     public Planet() {
-        
-        centerStar = new Star();
+        super();
+        this.centerStar = new Star();
     }
 
     public Planet(String name, double x, double y, double z, Star star) {
         super(name, x, y, z);
-        this.centerStar =  star;
+        this.centerStar = star;
     }
 
     public Star getCenterStar() { return this.centerStar; }
@@ -22,11 +22,8 @@ public class Planet extends CelestialObject {
                 this.centerStar.getName(),
                 this.getDistanceBetween(this, this.centerStar));
     }
-
-public boolean equals(Planet obj) {
-
-    if (!super.equals(obj)) return false;
-
+    public boolean equals(Planet obj) {
+        if (!super.equals(obj)) return false;
         return this.centerStar.equals(obj.centerStar);
     }
 
