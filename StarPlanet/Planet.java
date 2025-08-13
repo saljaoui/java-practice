@@ -25,7 +25,7 @@ public boolean equals(Planet obj) {
     if (!super.equals(obj.centerStar)) return false;
         // if (!(obj instanceof Planet)) return false;
         
-        return this.centerStar.equals(obj.centerStar);
+        return this.centerStar == obj.centerStar;
     }
 
 }
