@@ -21,7 +21,7 @@ public class Star extends CelestialObject {
     }
 
     public String toString() {
-        return String.format("s% shines at the %.3f magnitude", magnitude);
+        return String.format("%s shines at the %.3f magnitude", this.name, this.magnitude);
     }
 
     public int hashCode() {
