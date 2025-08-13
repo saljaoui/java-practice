@@ -19,7 +19,8 @@ public class Star extends CelestialObject {
     public void setMagnitude(double magnitude) { this.magnitude = magnitude; }
 
     public boolean equals(Star earth) {
-        if (this == null || earth == null) { return false; }
+        if (earth == null) { return false; }
+       if (this.getClass() != earth.getClass()) return false;
 
         return this.name == earth.name &&
         this.x == earth.x &&
