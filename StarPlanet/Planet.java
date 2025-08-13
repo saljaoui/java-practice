@@ -20,9 +20,9 @@ public class Planet extends CelestialObject {
                 this.getDistanceBetween(this, this.centerStar));
     }
 
-    public boolean equals(Planet star) {
-        if (!super.equals(star)) return false;
-        return star.centerStar == this.centerStar;
+    public boolean equals(Star earth) {
+        if (!super.equals(earth)) return false;
+        return this.centerStar.magnitude == earth.magnitude;
     }
 
 }
