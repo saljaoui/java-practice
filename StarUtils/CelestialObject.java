@@ -45,7 +45,7 @@ public class CelestialObject {
     }
 
     public boolean equals(CelestialObject earth) {
-        
+
         return this.name == earth.name &&
         this.x == earth.x &&
         this.y == earth.y &&
@@ -53,6 +53,7 @@ public class CelestialObject {
     }
 
     public int hashCode() {
+        if (this == null) return;
         return Objects.hash(x, y, z, name);
     }
 }
