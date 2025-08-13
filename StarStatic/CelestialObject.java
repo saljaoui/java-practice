@@ -42,5 +42,4 @@ public class CelestialObject {
         return distanceInKm;
     }
 
-
 }
