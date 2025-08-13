@@ -1,3 +1,5 @@
+import java.util.Objects;
+
 public class Planet extends CelestialObject {
     Star centerStar;
     public Planet() {
@@ -25,7 +27,11 @@ public boolean equals(Planet obj) {
     if (!super.equals(obj.centerStar)) return false;
         // if (!(obj instanceof Planet)) return false;
         
-        return this.centerStar == obj.centerStar;
+        return this.centerStar.equals(obj.centerStar);
+    }
+
+        public int hashCode() {
+        return Objects.hash(x, y, z, name, centerStar);
     }
 
 }
