@@ -24,13 +24,12 @@ public class Planet extends CelestialObject {
     }
 
 public boolean equals(Planet obj) {
-    if (obj ==  null) return false;
+    // if (obj ==  null) return false;
     if (!super.equals(obj.centerStar)) return false;
         // if (!(obj instanceof Planet)) return false;
         
         return this.centerStar.equals(obj.centerStar);
     }
-
 
     public int hashCode() {
         return Objects.hash(this.name, this.x, this.y, this.z, this.centerStar);
