@@ -15,7 +15,11 @@ public class Galaxy {
         Map<String, Integer> map = new HashMap<>();
         for (int i = 0; i < this.celestialObjects.size(); i++) {
             String name = celestialObjects.get(i).getClass().toString().replace("class ", "");
-            map.merge(name, celestialObjects.get(i).mass, Integer::sum);
+            if (name.length() == 15) {
+                map.merge("Other", celestialObjects.get(i).mass, Integer::sum);
+                } else {
+                    map.merge(name, celestialObjects.get(i).mass, Integer::sum);
+                    }
         }
         return map;
     }
