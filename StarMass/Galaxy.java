@@ -1,0 +1,22 @@
+// import java.util.ArrayList;
+// import java.util.List;
+import java.util.*;
+
+public class Galaxy {
+    private List<CelestialObject> celestialObjects;
+
+    public Galaxy() { this.celestialObjects = new ArrayList<>(); }
+
+    public List<CelestialObject> getCelestialObjects() { return celestialObjects; }
+
+    public void addCelestialObject(CelestialObject obj) { celestialObjects.add(obj); }
+
+    public Map<String, Integer> computeMassRepartition() {
+        Map<String, Integer> map = new HashMap<>();
+        for (int i = 0; i < this.celestialObjects.size(); i++) {
+            String name = celestialObjects.get(i).getClass().toString().replace("class ", "");
+            map.merge(name, celestialObjects.get(i).mass, Integer::sum);
+        }
+        return map;
+    }
+}
