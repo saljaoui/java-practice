@@ -16,9 +16,9 @@ public class Galaxy {
         for (int i = 0; i < this.celestialObjects.size(); i++) {
             String name = celestialObjects.get(i).getClass().toString().replace("class ", "");
             if (name.length() == 15) {
-                map.merge("Other", celestialObjects.get(i).mass, Integer::sum);
+                map.merge("Other", celestialObjects.get(i).getMass(), Integer::sum);
                 } else {
-                    map.merge(name, celestialObjects.get(i).mass, Integer::sum);
+                    map.merge(name, celestialObjects.get(i).getMass(), Integer::sum);
                     }
         }
         return map;
