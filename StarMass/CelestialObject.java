@@ -4,7 +4,7 @@ public class CelestialObject {
     private double x;
     private double y;
     private double z;
-    public int mass;
+    private int mass;
     private String name;
     public static final long KM_IN_ONE_AU = 150_000_000L;
 
