@@ -32,7 +32,7 @@ public class CelestialObject {
     public double getZ() { return z; }
     public String getName() { return name; }
     public int getMass() { return this.mass; }
-    public setMass(int mass) { this.mass = mass; }
+    public void setMass(int mass) { this.mass = mass; }
 
 
     public void setX(double x) { this.x = x; }
