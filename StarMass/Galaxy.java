@@ -13,13 +13,16 @@ public class Galaxy {
 
     public Map<String, Integer> computeMassRepartition() {
         Map<String, Integer> map = new HashMap<>();
+
+        map.put("Star", 0);
+
         for (int i = 0; i < this.celestialObjects.size(); i++) {
             String name = celestialObjects.get(i).getClass().toString().replace("class ", "");
             if (name.length() == 15) {
                 map.merge("Other", celestialObjects.get(i).getMass(), Integer::sum);
                 } else {
                     map.merge(name, celestialObjects.get(i).getMass(), Integer::sum);
-                    }
+            }
         }
         return map;
     }
