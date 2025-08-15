@@ -15,6 +15,8 @@ public class Galaxy {
         Map<String, Integer> map = new HashMap<>();
 
         map.put("Star", 0);
+        map.put("Other", 0);
+        map.put("Planet", 0);
 
         for (int i = 0; i < this.celestialObjects.size(); i++) {
             String name = celestialObjects.get(i).getClass().toString().replace("class ", "");
