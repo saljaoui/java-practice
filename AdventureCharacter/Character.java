@@ -1,8 +1,8 @@
 
 public class Character {
-    String final name;
-    int final maxHealth;
-    int currentHealth;
+    private final String  name;
+    private final int  maxHealth;
+    private int currentHealth;
 
     public Character(String name, int maxHealth) {
         this.name = name;
