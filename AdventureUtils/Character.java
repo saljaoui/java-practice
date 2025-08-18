@@ -18,7 +18,7 @@ public class Character {
     public static String printStatus() {
         String add = "------------------------------------------";
         if (!fighting) {
-            return String.format("%s\nNobody's fighting right now !\n%s", add, add);
+            return String.format("%s\nNobody's fighting right now !\n%s\n", add, add);
         } else {
             StringBuilder res = new StringBuilder(add);
             res.append("\nCharacters currently fighting :\n");
@@ -28,6 +28,7 @@ public class Character {
                 res.append("\n");
             }
             res.append(add);
+            res.append("\n");
             return res.toString();
         }
     }
