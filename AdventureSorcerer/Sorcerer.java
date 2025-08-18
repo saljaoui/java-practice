@@ -19,7 +19,7 @@ public class Sorcerer extends Character implements Healer {
         if (newHealth > character.getMaxHealth()) {
             newHealth = character.getMaxHealth();
         }
-        character.currentHealth = newHealth;
+        character.setCurrentHealth(newHealth);
     }
 
     @Override

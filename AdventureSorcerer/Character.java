@@ -3,8 +3,12 @@ import java.util.*;
 public class Character {
     private final String name;
     private final int maxHealth;
-    public int currentHealth;
+    private int currentHealth;
     private static List<Character> allCharacters = new ArrayList<>();
+
+    public void setCurrentHealth(int newCurrentHealth) {
+        this.currentHealth = newCurrentHealth;
+    }
 
     public Character(String name, int maxHealth) {
         this.name = name;
