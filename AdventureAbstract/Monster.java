@@ -22,5 +22,8 @@ public class Monster extends Character {
     public void takeDamage(int damage) {
         int actualDamage = (int) Math.floor(damage * 0.8);
         setCurrentHealth(getCurrentHealth() - actualDamage);
+    if (getCurrentHealth() < 0) {
+        setCurrentHealth(0);
+    }
     }
 }

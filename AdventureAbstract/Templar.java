@@ -52,9 +52,9 @@ public String toString() {
 
     public void takeDamage(int damage) {
         int actualDamage = damage - shield;
-        if (actualDamage < 0) {
-            actualDamage = 0;
-        }
         setCurrentHealth(getCurrentHealth() - actualDamage);
+        if (getCurrentHealth() < 0) {
+        setCurrentHealth(0);
+        }
     }
 }
