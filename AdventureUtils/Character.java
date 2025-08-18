@@ -15,23 +15,21 @@ public class Character {
         allCharacters.add(this);
     }
 
-    public static String printStatus() {
-        String add = "------------------------------------------";
-        if (!fighting) {
-            return String.format("%s\nNobody's fighting right now !\n%s\n", add, add);
-        } else {
-            StringBuilder res = new StringBuilder(add);
-            res.append("\nCharacters currently fighting :\n");
-            for (Character character : allCharacters) {
-                res.append(" - ");
-                res.append(character.toString());
-                res.append("\n");
-            }
-            res.append(add);
-            res.append("\n");
-            return res.toString();
+public static String printStatus() {
+    String add = "------------------------------------------";
+    if (allCharacters.isEmpty()) {
+        return String.format("%s%nNobody's fighting right now !%n%s%n", add, add);
+    } else {
+        StringBuilder res = new StringBuilder(add);
+        res.append("\nCharacters currently fighting :\n");
+        for (Character character : allCharacters) {
+            res.append(" - ").append(character.toString()).append("\n");
         }
+        res.append(add).append("\n");
+        return res.toString();
     }
+}
+
 
     public static Character fight(Character c1, Character c2) {
         while (c1.getCurrentHealth() > 0 && c2.getCurrentHealth() > 0) {
@@ -68,6 +66,8 @@ public class Character {
 
     public void attack(Character character) {
         character.takeDamage(9);
-         fighting = allCharacters.stream().anyMatch(c -> c.currentHealth > 0);
+        if (character.currentHealth < 0) {
+            character.currentHealth = 0;
+        }
     }
 }
