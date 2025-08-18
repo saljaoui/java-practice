@@ -46,6 +46,9 @@ public class Sorcerer extends Character implements Healer {
     }
 
     public void takeDamage(int damage) {
-        setCurrentHealth(getCurrentHealth() - damage);
+    setCurrentHealth(getCurrentHealth() - damage);
+    if (getCurrentHealth() < 0) {
+        setCurrentHealth(0);
+    }
     }
 }
