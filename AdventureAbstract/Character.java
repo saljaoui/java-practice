@@ -6,7 +6,7 @@ public abstract class Character {
     private int currentHealth;
     private static List<Character> allCharacters = new ArrayList<>();
 
-    public void setCurrentHealth(int newCurrentHealth) {
+    protected void setCurrentHealth(int newCurrentHealth) {
         this.currentHealth = newCurrentHealth;
     }
 
