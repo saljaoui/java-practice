@@ -68,8 +68,6 @@ public class Character {
 
     public void attack(Character character) {
         character.takeDamage(9);
-        if (character.currentHealth < 0) {
-            character.currentHealth = 0;
-        }
+         fighting = allCharacters.stream().anyMatch(c -> c.currentHealth > 0);
     }
 }
