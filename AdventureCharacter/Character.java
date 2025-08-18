@@ -10,9 +10,9 @@ public class Character {
         this.maxHealth = maxHealth;
     }
 
-    public int getMaxHealth() { return maxHealth; }
-    public int getCurrentHealth() { return currentHealth; }
-    public String getName() { return name; }
+    public int getMaxHealth() { return this.maxHealth; }
+    public int getCurrentHealth() { return this.currentHealth; }
+    public String getName() { return this.name; }
 
 
     public String toString() {
