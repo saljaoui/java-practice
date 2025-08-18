@@ -1,7 +1,7 @@
 
 public class Character {
-    String name;
-    int maxHealth;
+    String final name;
+    int final maxHealth;
     int currentHealth;
 
     public Character(String name, int maxHealth) {
@@ -9,6 +9,11 @@ public class Character {
         this.currentHealth = maxHealth;
         this.maxHealth = maxHealth;
     }
+
+    public int getMaxHealth() { return maxHealth; }
+    public int getCurrentHealth() { return currentHealth; }
+    public String getName() { return name; }
+
 
     public String toString() {
         if (this.currentHealth == 0) {
