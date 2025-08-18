@@ -15,7 +15,7 @@ public class Character {
 
     public static String printStatus() {
         String add = "------------------------------------------";
-        if (allCharacters.size() == 0) {
+        if (allCharacters.size() < 2) {
             return String.format("%s\nNobody's fighting right now !\n%s", add, add);
         } else {
             StringBuilder res = new StringBuilder(add);
