@@ -4,23 +4,23 @@ public class Character {
     private final String  name;
     private final int  maxHealth;
     private int currentHealth;
-    private static ArrayList<Character> characters = new ArrayList<>();
+    private static ArrayList<Character> allCharacters = new ArrayList<>();
 
     public Character(String name, int maxHealth) {
         this.name = name;
         this.currentHealth = maxHealth;
         this.maxHealth = maxHealth;
-        characters.add(this);
+        allCharacters.add(this);
     }
 
     public static String printStatus() {
         String add = "------------------------------------------";
-        if (characters.size() == 0) {
+        if (allCharacters.size() == 0) {
             return String.format("%s\nNobody's fighting right now !\n%s", add, add);
         } else {
             StringBuilder res = new StringBuilder(add);
                 res.append("\nCharacters currently fighting :\n");
-            for (Character character : characters) {
+            for (Character character : allCharacters) {
                 res.append("- ");
                 res.append(character.toString());
                 res.append("\n");
