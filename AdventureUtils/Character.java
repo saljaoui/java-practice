@@ -11,7 +11,7 @@ public class Character {
         this.name = name;
         this.currentHealth = maxHealth;
         this.maxHealth = maxHealth;
-        fighting = true;
+        fighting = allCharacters.size() > 0;
         allCharacters.add(this);
     }
 
@@ -67,8 +67,7 @@ public class Character {
     }
 
     public void attack(Character character) {
-        fighting = true;
-        character.currentHealth -= 9;
+        character.takeDamage(9);
         if (character.currentHealth < 0) {
             character.currentHealth = 0;
         }
