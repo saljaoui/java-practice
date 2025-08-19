@@ -4,6 +4,6 @@ public class DeadCharacterException extends Exception {
         this.character = character;
         }
         public String getMessage() {
-            return String.format("The %s Geralt de Riv is dead.", character.getClass().getName());
+            return String.format("The %s %s is dead.", character.getClass().getName(), character.getName());
         }
 }
