@@ -14,7 +14,10 @@ public class Monster extends Character {
             base = String.format("%s is a monster with %d HP", getName(), getCurrentHealth());
         }
         if (getWeapon() != null) {
-            base += ". He has the weapon " + getWeapon().toString();
+                         base += String.format(
+            " He has the weapon %s.",
+            getWeapon().toString()
+        );
         }
         return base;
     }

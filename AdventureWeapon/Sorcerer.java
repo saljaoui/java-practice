@@ -38,7 +38,10 @@ public class Sorcerer extends Character implements Healer {
             );
         }
         if (getWeapon()!= null) {
-             base += " He has the weapon " + getWeapon().toString();
+                          base += String.format(
+            " He has the weapon %s.",
+            getWeapon().toString()
+        );
         }
         return  base;
     }
