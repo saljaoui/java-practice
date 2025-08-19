@@ -50,7 +50,7 @@ public class Templar extends Character implements Healer, Tank {
 
     public void attack(Character character) {
         heal(this); 
-        if (character.getWeapon()!= null) {
+        if (this.getWeapon()!= null) {
         character.takeDamage(this.getWeapon().getDamage());
         } else {
         character.takeDamage(6);
@@ -63,6 +63,9 @@ public class Templar extends Character implements Healer, Tank {
 
     public void takeDamage(int damage) {
         int actualDamage = damage - shield;
+        if (actualDamage < 0) {
+            actualDamage = 0;
+        }
         setCurrentHealth(getCurrentHealth() - actualDamage);
         if (getCurrentHealth() < 0) {
         setCurrentHealth(0);

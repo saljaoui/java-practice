@@ -20,7 +20,7 @@ public class Monster extends Character {
     }
 
     public void attack(Character character) {
-        if (character.getWeapon()!= null) {
+        if (this.getWeapon()!= null) {
         character.takeDamage(this.getWeapon().getDamage());
         } else {
         character.takeDamage(7);
