@@ -1,11 +1,8 @@
-import java.io.IOException;
-import java.util.stream.Stream;
+import java.util.Set;
 
 public class ExerciseRunner {
-    public static void main(String[] args) throws IOException {
-        System.out.println(StreamReduce.sumAll(Stream.of(3, 5, 7, 10)));
-        System.out.println(StreamReduce.sumAll(Stream.of()));
-        System.out.println(StreamReduce.divideAndAddElements(Stream.of(3, 5, 7, 10), 2));
-        System.out.println(StreamReduce.divideAndAddElements(Stream.of(), 2));
+
+    public static void main(String[] args) {
+        System.out.println(KeepTheChange.computeChange(18, Set.of(5, 1, 3, 7)));
     }
 }
