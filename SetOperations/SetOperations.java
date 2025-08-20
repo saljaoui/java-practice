@@ -3,19 +3,19 @@ import java.util.Set;
 
 public class SetOperations {  
 public static Set<Integer> union(Set<Integer> set1, Set<Integer> set2) {
-    Set<Integer> result = new HashSet<>(set1);
-    result.addAll(set2);
-    return result;
+    Set<Integer> res = new HashSet<>(set1);
+    res.addAll(set2);
+    return res;
 }
 
     public static Set<Integer> intersection(Set<Integer> set1, Set<Integer> set2) {
         // your code here
-        Set<Integer> result = new HashSet<>();
+        Set<Integer> res = new HashSet<>();
         for (Integer value : set1) {
             if (set2.contains(value)) {
-                result.add(value);
+                res.add(value);
             }
         }
-        return result;
+        return res;
     }
 } 
