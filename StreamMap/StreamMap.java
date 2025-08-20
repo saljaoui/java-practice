@@ -31,7 +31,7 @@ public class StreamMap {
     List<Double> list = s.toList();
     for (Double d : list) {
         if (d > 42) {
-            res.add(d.intValue()); // convert double → int
+            res.add(d.intValue());
         }
     }
     return res;

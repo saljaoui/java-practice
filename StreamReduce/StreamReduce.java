@@ -1,0 +1,13 @@
+import java.util.List;
+import java.util.stream.*;
+
+public class StreamReduce {
+
+    public static Integer sumAll(Stream<Integer> s) {
+        return s.reduce(0, (a, b) -> a + b);
+    }
+
+    public static Integer divideAndAddElements(Stream<Integer> s, int divider) {
+        return s.mapToInt((d) -> d / divider).sum();
+    }
+}

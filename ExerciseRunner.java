@@ -3,8 +3,9 @@ import java.util.stream.Stream;
 
 public class ExerciseRunner {
     public static void main(String[] args) throws IOException {
-        // System.out.println(StreamMap.sumOfStringLength(Stream.of("Bonjour", "le", "monde !")));
-        // System.out.println(StreamMap.upperCaseAllString(Stream.of("IL", "Fait", "beaU !!")));
-        System.out.println(StreamMap.uniqIntValuesGreaterThan42(Stream.of(23.439, 42.34, 39194.4)));
+        System.out.println(StreamReduce.sumAll(Stream.of(3, 5, 7, 10)));
+        System.out.println(StreamReduce.sumAll(Stream.of()));
+        System.out.println(StreamReduce.divideAndAddElements(Stream.of(3, 5, 7, 10), 2));
+        System.out.println(StreamReduce.divideAndAddElements(Stream.of(), 2));
     }
 }
