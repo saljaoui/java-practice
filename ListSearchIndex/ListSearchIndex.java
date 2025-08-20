@@ -10,7 +10,7 @@ public class ListSearchIndex {
                 return i;
             }
         }
-        return null;
+        return new ArrayList<>();
     }
 
     public static Integer findFirstIndex(List<Integer> list, Integer value) {
@@ -21,7 +21,7 @@ public class ListSearchIndex {
                 return i;
             }
         }
-        return null;
+        return new ArrayList<>();
     }
 
     public static List<Integer> findAllIndexes(List<Integer> list, Integer value) {
