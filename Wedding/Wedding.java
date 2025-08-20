@@ -10,7 +10,7 @@ public class Wedding {
         List<String> list1 = new ArrayList<>(first);
         List<String> list2 = new ArrayList<>(second);
         Map<String, String> map = new HashMap<>();
-        for (int i = 0; i < list1.size(); i++) {
+        for (int i = 0; i < Math.min(list1.size(), list2.size()) ; i++) {
             map.put(list1.get(i), list2.get(i));
         }
         return map;
