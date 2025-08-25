@@ -8,6 +8,6 @@ public class RegexMatch {
     }
     
     public static boolean containsAtLeast3SuccessiveA(String s) {
-    return s.matches("^\\w+A{3,}\\w+$");
+    return s.matches("^.*A{3,}.*$");
     }
 }
