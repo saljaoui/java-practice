@@ -4,7 +4,7 @@ public class RegexMatch {
     }
     
     public static boolean startWithLetterAndEndWithNumber(String s) {
-        return s.matches("^[A-Za-z].+\\d$");
+        return s.matches("^[A-Za-z]\\w*\\d$");
     }
     
     public static boolean containsAtLeast3SuccessiveA(String s) {
