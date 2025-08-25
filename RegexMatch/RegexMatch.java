@@ -1,6 +1,6 @@
 public class RegexMatch {
     public static boolean containsOnlyAlpha(String s) {
-        return s.matches("^\\w+");
+        return s.matches("^[A-Za-z]+");
     }
     
     public static boolean startWithLetterAndEndWithNumber(String s) {
