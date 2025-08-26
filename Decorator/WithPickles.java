@@ -14,6 +14,7 @@ public class WithPickles extends RacletteDecorator {
         return 50;
     }
     public String getIngredients() {
+        if (raclette == null) { return null;}
         return raclette.getIngredients() + ", cornichons";
     }
         public String toString() {

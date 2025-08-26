@@ -12,6 +12,8 @@ public abstract class RacletteDecorator implements Raclette{
     }
 
     public String getIngredients() {
+        if (raclette == null) { return null;}
+
         return this.raclette.getIngredients();
     }
         public String toString() {
