@@ -11,8 +11,7 @@ public class WithColdMeats extends RacletteDecorator {
 
     @Override
     public String getIngredients() {
-        if (raclette == null) { return null;}
-        return raclette.getIngredients() + ", charcuterie";
+        return  ", charcuterie";
     }
 
     @Override
