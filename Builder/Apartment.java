@@ -1,4 +1,4 @@
-public class Apartment {
+public class Apartment implements Housing {
     private int size;
     private int price;
     private int rooms;
