@@ -3,7 +3,8 @@ package Singleton;
 public class Excalibur {
     private String name;
     private static Excalibur INSTANCE;
-    public Excalibur(String name) {
+
+    private Excalibur(String name) {
         this.name = name;
     }
 
