@@ -1,9 +1,16 @@
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
 public class RegexReplace {
-    public static String removeUnits(String s) {
-        if (!s.matches("\\d{1,}cm et \\d{1,}€")) {
+ 
+public static String removeUnits(String s) {
+        Pattern p = Pattern.compile("\\d+cm( |$)|\\d+€( |$)");
+        Matcher m = p.matcher(s);
+        if (m.find()) {
+            return s.replaceAll("cm|€", "");
+        } else {
             return s;
         }
-        return s.replaceAll("cm|€", "");
     }
 
 public static String obfuscateEmail(String s) {
