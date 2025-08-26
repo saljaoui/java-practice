@@ -1,5 +1,3 @@
-package Singleton;
-
 public class Excalibur {
     private String name;
     private static Excalibur INSTANCE;
