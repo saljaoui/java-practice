@@ -29,6 +29,5 @@ public class DifferenceBetweenDate {
         return ChronoUnit.HOURS.between(dateTime2, dateTime1);
     }
     return ChronoUnit.HOURS.between(dateTime1, dateTime2);
-        return ChronoUnit.HOURS.between(dateTime1, dateTime2);
     }
 }
