@@ -1,11 +1,13 @@
 public class ExerciseRunner {
 
-    public static void main(String[] args)  {
-        Raclette r = new BaseRaclette();
-        System.out.println(r);
-        r = new WithPickles(r);
-        System.out.println(r);
-        r = new WithColdMeats(r);
-        System.out.println(r);
-    }
+  public static void main(String[] args)  {
+    Context context = new Context();
+    System.out.println(context.execute(23, 43));
+
+    context.changeStrategy(new MaxStrategy());
+    System.out.println(context.execute(23, 43));
+
+    context.changeStrategy(new ConcatStrategy());
+    System.out.println(context.execute(23, 43));
+  }
 }
