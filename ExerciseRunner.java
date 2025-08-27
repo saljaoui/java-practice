@@ -1,9 +1,11 @@
 public class ExerciseRunner {
 
-
     public static void main(String[] args)  {
-
-        System.out.println(DriverFactory.getDriver("Car").createTransport().getDistance());
-        System.out.println(DriverFactory.getDriver("Plane").createTransport().getDistance());
+        Raclette r = new BaseRaclette();
+        System.out.println(r);
+        r = new WithPickles(r);
+        System.out.println(r);
+        r = new WithColdMeats(r);
+        System.out.println(r);
     }
 }

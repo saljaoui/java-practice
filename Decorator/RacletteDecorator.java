@@ -1,7 +1,7 @@
 
 public abstract class RacletteDecorator implements Raclette{
 
-    protected Raclette raclette;
+    private Raclette raclette;
 
     public RacletteDecorator(Raclette raclette) {
         this.raclette = raclette;

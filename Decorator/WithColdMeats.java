@@ -1,17 +1,19 @@
 public class WithColdMeats extends RacletteDecorator {
+    private Raclette decoratedRaclette;
 
     public WithColdMeats(Raclette raclette) {
         super(raclette);
+        this.decoratedRaclette = raclette;
     }
 
     @Override
     public int getCalories() {
-        return raclette.getCalories() + 350;
+        return this.decoratedRaclette.getCalories() + 350;
     }
 
     @Override
     public String getIngredients() {
-        return  ", charcuterie";
+        return this.decoratedRaclette.getIngredients() + ", charcuterie";
     }
 
     @Override
